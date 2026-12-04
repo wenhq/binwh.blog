@@ -1,5 +1,5 @@
 ---
-title: 用 laya 自建判断模型服务：给 Agent 加一个「系统一」
+title: 用 laya 自建判断模型服务：给 Agent 加一个「SystemOne」
 slug: self-host-laya-decision-model
 date: 2026-12-03T18:00:00+08:00
 author: wenhq
