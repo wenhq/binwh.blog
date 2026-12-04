@@ -1,5 +1,5 @@
 ---
-title: "Self-Hosting a laya Decision Model Service: A System One for Your Agent"
+title: "Self-Hosting a laya Decision Model Service: A SystemOne for Your Agent"
 slug: self-host-laya-decision-model
 date: 2026-12-03T18:00:00+08:00
 author: wenhq
